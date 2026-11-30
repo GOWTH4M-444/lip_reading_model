@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "current_epoch": 10,
+  "total_epochs": 10,
+  "device": "cuda",
+  "best_val_cer": 0.5614651482109684,
+  "best_val_wer": 0.868,
+  "elapsed_sec": 651.01
+}

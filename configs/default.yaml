@@ -1,0 +1,58 @@
+dataset:
+  # Source directory where GRID archives (alignments.zip, s*.zip) live (override with LIPREAD_SOURCE_DIR)
+  source_dir: "data/source"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  manifest_path: "data/manifest.csv"
+  splits_path: "data/splits.json"
+  # Standard LipNet unseen-speaker test split when those speakers are present;
+  # otherwise automatically selects unseen val/test speakers proportionally.
+  preferred_test_speakers: ["s1", "s2", "s20", "s22"]
+  preferred_val_speakers: ["s3", "s4"]
+  val_speaker_ratio: 0.12
+  test_speaker_ratio: 0.15
+  split_seed: 42
+
+preprocess:
+  mouth_height: 50
+  mouth_width: 100
+  channels: 1                 # 1 = grayscale (robust across lighting/speakers), 3 = RGB
+  max_frames: 150             # safety cap for long custom videos; GRID is 75 frames
+  fps: 25
+  margin_x: 0.25              # horizontal padding around detected lip contour
+  margin_y: 0.45              # vertical padding around detected lip contour
+  smoothing_alpha: 0.65       # temporal EMA smoothing on mouth bounding box
+  align_rotation: true        # rotate frame to keep mouth corners horizontal
+  landmarker_model_path: "models/assets/face_landmarker.task"
+  allow_center_fallback: true # fallback lower-face crop if detector misses all frames
+
+model:
+  in_channels: 1
+  cnn_channels: [32, 64, 96]
+  cnn_dropout: 0.2
+  spatial_pool_size: [3, 6]   # adaptive pool (H, W) before BiLSTM projection
+  proj_dim: 256
+  lstm_hidden_size: 256
+  lstm_num_layers: 2
+  lstm_dropout: 0.3
+  bidirectional: true
+
+train:
+  runs_dir: "runs"
+  batch_size: 16
+  num_workers: 0              # Windows-safe default; increase to 2-4 if desired
+  epochs: 25
+  learning_rate: 0.0008
+  scheduler_type: "onecycle"
+  weight_decay: 0.0001
+  grad_clip_norm: 5.0
+  use_amp: true
+  seed: 42
+  horizontal_flip_prob: 0.5
+  temporal_mask_prob: 0.2
+  max_temporal_mask_frames: 4
+  brightness_jitter: 0.15
+  early_stopping_patience: 10
+
+decode:
+  beam_width: 10

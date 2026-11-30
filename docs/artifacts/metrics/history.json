@@ -1,0 +1,492 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 2.7216550237454546,
+    "val_loss": 2.283674819128854,
+    "val_cer": 0.8773927792585413,
+    "val_wer": 0.999,
+    "val_exact_match": 0.0,
+    "lr": 0.0002221466604514651,
+    "epoch_sec": 197.14,
+    "is_best": true,
+    "sample_preview": [
+      {
+        "sample_id": "s15/bbad8n",
+        "speaker_id": "s15",
+        "reference": "bin blue at d eight now",
+        "prediction": "sl on"
+      },
+      {
+        "sample_id": "s15/bbad9s",
+        "speaker_id": "s15",
+        "reference": "bin blue at d nine soon",
+        "prediction": "sl on"
+      },
+      {
+        "sample_id": "s15/bbae1a",
+        "speaker_id": "s15",
+        "reference": "bin blue at e one again",
+        "prediction": "sl on"
+      },
+      {
+        "sample_id": "s15/bbaezp",
+        "speaker_id": "s15",
+        "reference": "bin blue at e zero please",
+        "prediction": "sl on"
+      },
+      {
+        "sample_id": "s15/bbak2n",
+        "speaker_id": "s15",
+        "reference": "bin blue at k two now",
+        "prediction": "slay  on"
+      },
+      {
+        "sample_id": "s15/bbak3s",
+        "speaker_id": "s15",
+        "reference": "bin blue at k three soon",
+        "prediction": "sl on"
+      }
+    ]
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1.803382334617761,
+    "val_loss": 1.4482728753771101,
+    "val_cer": 0.6288264275906631,
+    "val_wer": 0.958,
+    "val_exact_match": 0.0,
+    "lr": 0.0006065130180940526,
+    "epoch_sec": 265.99,
+    "is_best": true,
+    "sample_preview": [
+      {
+        "sample_id": "s15/bbad8n",
+        "speaker_id": "s15",
+        "reference": "bin blue at d eight now",
+        "prediction": "pce wre it eir now"
+      },
+      {
+        "sample_id": "s15/bbad9s",
+        "speaker_id": "s15",
+        "reference": "bin blue at d nine soon",
+        "prediction": "pce wre it eir now"
+      },
+      {
+        "sample_id": "s15/bbae1a",
+        "speaker_id": "s15",
+        "reference": "bin blue at e one again",
+        "prediction": "pce wre it ir now"
+      },
+      {
+        "sample_id": "s15/bbaezp",
+        "speaker_id": "s15",
+        "reference": "bin blue at e zero please",
+        "prediction": "pce wre bt eire now"
+      },
+      {
+        "sample_id": "s15/bbak2n",
+        "speaker_id": "s15",
+        "reference": "bin blue at k two now",
+        "prediction": "pce wre it ie now"
+      },
+      {
+        "sample_id": "s15/bbak3s",
+        "speaker_id": "s15",
+        "reference": "bin blue at k three soon",
+        "prediction": "pce wre it eir now"
+      }
+    ]
+  },
+  {
+    "epoch": 3,
+    "train_loss": 1.5594045479838459,
+    "val_loss": 1.4284303831675695,
+    "val_cer": 0.6277764316291091,
+    "val_wer": 0.998,
+    "val_exact_match": 0.0,
+    "lr": 0.0007999978462519792,
+    "epoch_sec": 299.53,
+    "is_best": true,
+    "sample_preview": [
+      {
+        "sample_id": "s15/bbad8n",
+        "speaker_id": "s15",
+        "reference": "bin blue at d eight now",
+        "prediction": "pce bree it  leaon"
+      },
+      {
+        "sample_id": "s15/bbad9s",
+        "speaker_id": "s15",
+        "reference": "bin blue at d nine soon",
+        "prediction": "plce bree it  leaon"
+      },
+      {
+        "sample_id": "s15/bbae1a",
+        "speaker_id": "s15",
+        "reference": "bin blue at e one again",
+        "prediction": "plce bre it  leaon"
+      },
+      {
+        "sample_id": "s15/bbaezp",
+        "speaker_id": "s15",
+        "reference": "bin blue at e zero please",
+        "prediction": "plce bre it  leaon"
+      },
+      {
+        "sample_id": "s15/bbak2n",
+        "speaker_id": "s15",
+        "reference": "bin blue at k two now",
+        "prediction": "plce bre it  leaon"
+      },
+      {
+        "sample_id": "s15/bbak3s",
+        "speaker_id": "s15",
+        "reference": "bin blue at k three soon",
+        "prediction": "pce bre it  leaon"
+      }
+    ]
+  },
+  {
+    "epoch": 4,
+    "train_loss": 1.4858643246915775,
+    "val_loss": 1.3242626246951876,
+    "val_cer": 0.5614651482109684,
+    "val_wer": 0.868,
+    "val_exact_match": 0.0,
+    "lr": 0.0007932325937219282,
+    "epoch_sec": 154.97,
+    "is_best": true,
+    "sample_preview": [
+      {
+        "sample_id": "s15/bbad8n",
+        "speaker_id": "s15",
+        "reference": "bin blue at d eight now",
+        "prediction": "lay wree at k te soon"
+      },
+      {
+        "sample_id": "s15/bbad9s",
+        "speaker_id": "s15",
+        "reference": "bin blue at d nine soon",
+        "prediction": "lay wree at k te soon"
+      },
+      {
+        "sample_id": "s15/bbae1a",
+        "speaker_id": "s15",
+        "reference": "bin blue at e one again",
+        "prediction": "lay wree at k te soon"
+      },
+      {
+        "sample_id": "s15/bbaezp",
+        "speaker_id": "s15",
+        "reference": "bin blue at e zero please",
+        "prediction": "lay wree at k te soon"
+      },
+      {
+        "sample_id": "s15/bbak2n",
+        "speaker_id": "s15",
+        "reference": "bin blue at k two now",
+        "prediction": "lay wree at k te soon"
+      },
+      {
+        "sample_id": "s15/bbak3s",
+        "speaker_id": "s15",
+        "reference": "bin blue at k three soon",
+        "prediction": "lay wree at k te soon"
+      }
+    ]
+  },
+  {
+    "epoch": 5,
+    "train_loss": 1.3695283667348064,
+    "val_loss": 1.3073546678300887,
+    "val_cer": 0.5813343025603748,
+    "val_wer": 0.9528333333333333,
+    "val_exact_match": 0.0,
+    "lr": 0.0007730742472986961,
+    "epoch_sec": 143.62,
+    "is_best": false,
+    "sample_preview": [
+      {
+        "sample_id": "s15/bbad8n",
+        "speaker_id": "s15",
+        "reference": "bin blue at d eight now",
+        "prediction": "plce gree it y fe soon"
+      },
+      {
+        "sample_id": "s15/bbad9s",
+        "speaker_id": "s15",
+        "reference": "bin blue at d nine soon",
+        "prediction": "plce gree it y fe soon"
+      },
+      {
+        "sample_id": "s15/bbae1a",
+        "speaker_id": "s15",
+        "reference": "bin blue at e one again",
+        "prediction": "plce gree it y fe soon"
+      },
+      {
+        "sample_id": "s15/bbaezp",
+        "speaker_id": "s15",
+        "reference": "bin blue at e zero please",
+        "prediction": "plce gree it y fe soon"
+      },
+      {
+        "sample_id": "s15/bbak2n",
+        "speaker_id": "s15",
+        "reference": "bin blue at k two now",
+        "prediction": "plce gree it y fe soon"
+      },
+      {
+        "sample_id": "s15/bbak3s",
+        "speaker_id": "s15",
+        "reference": "bin blue at k three soon",
+        "prediction": "plce gree it y fe soon"
+      }
+    ]
+  },
+  {
+    "epoch": 6,
+    "train_loss": 1.321319187411104,
+    "val_loss": 1.2921147611406114,
+    "val_cer": 0.5932881027380664,
+    "val_wer": 0.9525,
+    "val_exact_match": 0.0,
+    "lr": 0.0007402113593230282,
+    "epoch_sec": 132.35,
+    "is_best": false,
+    "sample_preview": [
+      {
+        "sample_id": "s15/bbad8n",
+        "speaker_id": "s15",
+        "reference": "bin blue at d eight now",
+        "prediction": "se greed it d nve soon"
+      },
+      {
+        "sample_id": "s15/bbad9s",
+        "speaker_id": "s15",
+        "reference": "bin blue at d nine soon",
+        "prediction": "se greed it d ne soon"
+      },
+      {
+        "sample_id": "s15/bbae1a",
+        "speaker_id": "s15",
+        "reference": "bin blue at e one again",
+        "prediction": "se greed it d nve soon"
+      },
+      {
+        "sample_id": "s15/bbaezp",
+        "speaker_id": "s15",
+        "reference": "bin blue at e zero please",
+        "prediction": "se greed it d ne soon"
+      },
+      {
+        "sample_id": "s15/bbak2n",
+        "speaker_id": "s15",
+        "reference": "bin blue at k two now",
+        "prediction": "se greed it d nve soon"
+      },
+      {
+        "sample_id": "s15/bbak3s",
+        "speaker_id": "s15",
+        "reference": "bin blue at k three soon",
+        "prediction": "se greed it d nve soon"
+      }
+    ]
+  },
+  {
+    "epoch": 7,
+    "train_loss": 1.3043156348097438,
+    "val_loss": 1.2769580492897639,
+    "val_cer": 0.5812131491801955,
+    "val_wer": 0.9496666666666667,
+    "val_exact_match": 0.0,
+    "lr": 0.0006957630360302466,
+    "epoch_sec": 128.36,
+    "is_best": false,
+    "sample_preview": [
+      {
+        "sample_id": "s15/bbad8n",
+        "speaker_id": "s15",
+        "reference": "bin blue at d eight now",
+        "prediction": "pce bree it o fe now"
+      },
+      {
+        "sample_id": "s15/bbad9s",
+        "speaker_id": "s15",
+        "reference": "bin blue at d nine soon",
+        "prediction": "pce breed it o fe now"
+      },
+      {
+        "sample_id": "s15/bbae1a",
+        "speaker_id": "s15",
+        "reference": "bin blue at e one again",
+        "prediction": "pce bree it o fie now"
+      },
+      {
+        "sample_id": "s15/bbaezp",
+        "speaker_id": "s15",
+        "reference": "bin blue at e zero please",
+        "prediction": "pce bree it o fe now"
+      },
+      {
+        "sample_id": "s15/bbak2n",
+        "speaker_id": "s15",
+        "reference": "bin blue at k two now",
+        "prediction": "pce bree it o fve now"
+      },
+      {
+        "sample_id": "s15/bbak3s",
+        "speaker_id": "s15",
+        "reference": "bin blue at k three soon",
+        "prediction": "pce bree it o fe now"
+      }
+    ]
+  },
+  {
+    "epoch": 8,
+    "train_loss": 1.650374553835811,
+    "val_loss": 1.3545229964786105,
+    "val_cer": 0.5938131007188434,
+    "val_wer": 1.0,
+    "val_exact_match": 0.0,
+    "lr": 0.0006412429117601988,
+    "epoch_sec": 132.25,
+    "is_best": false,
+    "sample_preview": [
+      {
+        "sample_id": "s15/bbad8n",
+        "speaker_id": "s15",
+        "reference": "bin blue at d eight now",
+        "prediction": "pcn bree it fire leaon"
+      },
+      {
+        "sample_id": "s15/bbad9s",
+        "speaker_id": "s15",
+        "reference": "bin blue at d nine soon",
+        "prediction": "pcn bree it fire leaon"
+      },
+      {
+        "sample_id": "s15/bbae1a",
+        "speaker_id": "s15",
+        "reference": "bin blue at e one again",
+        "prediction": "pcn bree it fire leaon"
+      },
+      {
+        "sample_id": "s15/bbaezp",
+        "speaker_id": "s15",
+        "reference": "bin blue at e zero please",
+        "prediction": "pcn bree it fire leaon"
+      },
+      {
+        "sample_id": "s15/bbak2n",
+        "speaker_id": "s15",
+        "reference": "bin blue at k two now",
+        "prediction": "pcn bree it fire leaon"
+      },
+      {
+        "sample_id": "s15/bbak3s",
+        "speaker_id": "s15",
+        "reference": "bin blue at k three soon",
+        "prediction": "pcn bree it fire leaon"
+      }
+    ]
+  },
+  {
+    "epoch": 9,
+    "train_loss": 1.3580526109701527,
+    "val_loss": 1.306691983389476,
+    "val_cer": 0.593166949357887,
+    "val_wer": 0.9161666666666667,
+    "val_exact_match": 0.0,
+    "lr": 0.0005785076039552196,
+    "epoch_sec": 129.2,
+    "is_best": false,
+    "sample_preview": [
+      {
+        "sample_id": "s15/bbad8n",
+        "speaker_id": "s15",
+        "reference": "bin blue at d eight now",
+        "prediction": "lay wried it fie soon"
+      },
+      {
+        "sample_id": "s15/bbad9s",
+        "speaker_id": "s15",
+        "reference": "bin blue at d nine soon",
+        "prediction": "lay wried it fie soon"
+      },
+      {
+        "sample_id": "s15/bbae1a",
+        "speaker_id": "s15",
+        "reference": "bin blue at e one again",
+        "prediction": "lay wreed it fie soon"
+      },
+      {
+        "sample_id": "s15/bbaezp",
+        "speaker_id": "s15",
+        "reference": "bin blue at e zero please",
+        "prediction": "lay wried it fie soon"
+      },
+      {
+        "sample_id": "s15/bbak2n",
+        "speaker_id": "s15",
+        "reference": "bin blue at k two now",
+        "prediction": "lay wreed it fie soon"
+      },
+      {
+        "sample_id": "s15/bbak3s",
+        "speaker_id": "s15",
+        "reference": "bin blue at k three soon",
+        "prediction": "lay wreed it fie soon"
+      }
+    ]
+  },
+  {
+    "epoch": 10,
+    "train_loss": 1.3276050951534186,
+    "val_loss": 1.2920968929926555,
+    "val_cer": 0.592480413536871,
+    "val_wer": 1.0,
+    "val_exact_match": 0.0,
+    "lr": 0.0005096934882798993,
+    "epoch_sec": 128.58,
+    "is_best": false,
+    "sample_preview": [
+      {
+        "sample_id": "s15/bbad8n",
+        "speaker_id": "s15",
+        "reference": "bin blue at d eight now",
+        "prediction": "pcy gree it sire non"
+      },
+      {
+        "sample_id": "s15/bbad9s",
+        "speaker_id": "s15",
+        "reference": "bin blue at d nine soon",
+        "prediction": "pcy gree it sire non"
+      },
+      {
+        "sample_id": "s15/bbae1a",
+        "speaker_id": "s15",
+        "reference": "bin blue at e one again",
+        "prediction": "pcy gree it sire non"
+      },
+      {
+        "sample_id": "s15/bbaezp",
+        "speaker_id": "s15",
+        "reference": "bin blue at e zero please",
+        "prediction": "pcy gree it sire non"
+      },
+      {
+        "sample_id": "s15/bbak2n",
+        "speaker_id": "s15",
+        "reference": "bin blue at k two now",
+        "prediction": "pcy gree it sire snon"
+      },
+      {
+        "sample_id": "s15/bbak3s",
+        "speaker_id": "s15",
+        "reference": "bin blue at k three soon",
+        "prediction": "pcy gree it sire non"
+      }
+    ]
+  }
+]

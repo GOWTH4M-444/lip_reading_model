@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentence Slot Accuracy · test · s1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --color-paper:#f5f5f5; --color-ink:#2d3142; --color-muted:#4f5d75; --color-accent:#bf4520; --font-sans:'Geist',system-ui,sans-serif; --font-serif:'Instrument Serif',serif; --font-mono:'Geist Mono',ui-monospace,monospace; }
+    body { font-family: var(--font-sans); background: var(--color-paper); color: var(--color-ink); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1000px; width: 100%; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
+    h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
+    svg { width: 100%; min-width: 1000px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">GRID 6-Slot Structural Analysis · test · s1 (1000 clips)</p>
+    <h1>Word Accuracy by Grammatical Position · Peak 25.2%</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="slot-accuracy-title slot-accuracy-desc">
+        <title id="slot-accuracy-title">GRID Grammar Slot Recognition Accuracy</title>
+        <desc id="slot-accuracy-desc">Exact word match rate across the six GRID sentence slots on unseen test predictions.</desc>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+        
+        <text transform="rotate(-90 24 230)" x="24" y="230" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">EXACT ACCURACY (%)</text>
+        <line x1="80" y1="344.0" x2="960" y2="344.0" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/><line x1="80" y1="268.0" x2="960" y2="268.0" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/><line x1="80" y1="192.0" x2="960" y2="192.0" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/><line x1="80" y1="116.0" x2="960" y2="116.0" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/><line x1="80" y1="40.0" x2="960" y2="40.0" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
+        <line x1="80" y1="40" x2="80" y2="420" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
+        <line x1="80" y1="420" x2="960" y2="420" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
+        <text x="72" y="424" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">0%</text>
+        <text x="72" y="348.0" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">10%</text><text x="72" y="272.0" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">20%</text><text x="72" y="196.0" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">30%</text><text x="72" y="120.0" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">40%</text><text x="72" y="44.0" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">50%</text>
+        <rect x="118" y="231.5" width="96" height="188.5" fill="#f5f5f5"/><rect x="118" y="231.5" width="96" height="188.5" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/><text x="166.0" y="223.5" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">24.8%</text><rect x="260" y="416.0" width="96" height="4.0" fill="#f5f5f5"/><rect x="260" y="416.0" width="96" height="4.0" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/><text x="308.0" y="408.0" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">0.0%</text><rect x="402" y="228.5" width="96" height="191.5" fill="#f5f5f5"/><rect x="402" y="228.5" width="96" height="191.5" fill="rgba(191,69,32,0.12)" stroke="#bf4520" stroke-width="1"/><text x="450.0" y="220.5" fill="#bf4520" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600">25.2%</text><rect x="544" y="389.6" width="96" height="30.4" fill="#f5f5f5"/><rect x="544" y="389.6" width="96" height="30.4" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/><text x="592.0" y="381.6" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">4.0%</text><rect x="686" y="416.0" width="96" height="4.0" fill="#f5f5f5"/><rect x="686" y="416.0" width="96" height="4.0" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/><text x="734.0" y="408.0" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">0.0%</text><rect x="828" y="230.8" width="96" height="189.2" fill="#f5f5f5"/><rect x="828" y="230.8" width="96" height="189.2" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/><text x="876.0" y="222.8" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">24.9%</text>
+        <text x="166.0" y="440" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Command</text><text x="308.0" y="440" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Color</text><text x="450.0" y="440" fill="#bf4520" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Preposition</text><text x="592.0" y="440" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Letter</text><text x="734.0" y="440" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Digit</text><text x="876.0" y="440" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Adverb</text>
+
+        <line x1="40" y1="462" x2="960" y2="462" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
+        <text x="40" y="478" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <rect x="40" y="490" width="14" height="10" rx="2" fill="rgba(191,69,32,0.12)" stroke="#bf4520" stroke-width="1"/>
+        <text x="60" y="498" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Highest Slot Accuracy</text>
+        <rect x="240" y="490" width="14" height="10" rx="2" fill="rgba(79,93,117,0.15)" stroke="#4f5d75" stroke-width="1"/>
+        <text x="260" y="498" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Other Grammar Positions</text>
+    
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

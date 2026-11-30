@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unseen Validation Error · grid_v1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --color-paper:#f5f5f5; --color-ink:#2d3142; --color-muted:#4f5d75; --color-accent:#bf4520; --font-sans:'Geist',system-ui,sans-serif; --font-serif:'Instrument Serif',serif; --font-mono:'Geist Mono',ui-monospace,monospace; }
+    body { font-family: var(--font-sans); background: var(--color-paper); color: var(--color-ink); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1000px; width: 100%; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
+    h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
+    svg { width: 100%; min-width: 1000px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Training Convergence · grid_v1</p>
+    <h1>Unseen-Speaker Validation Error · Best WER 86.8% / CER 56.1%</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="training-curves-title training-curves-desc">
+        <title id="training-curves-title">Unseen-Speaker Validation Error Across Epochs</title>
+        <desc id="training-curves-desc">Line chart of validation word error rate and character error rate on unseen speakers across training epochs.</desc>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+        <text transform="rotate(-90 24 230)" x="24" y="230" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">ERROR RATE (%)</text>
+
+        <line x1="80" y1="344.0" x2="960" y2="344.0" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/><line x1="80" y1="268.0" x2="960" y2="268.0" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/><line x1="80" y1="192.0" x2="960" y2="192.0" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/><line x1="80" y1="116.0" x2="960" y2="116.0" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/><line x1="80" y1="40.0" x2="960" y2="40.0" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
+        <line x1="80" y1="40" x2="80" y2="420" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
+        <line x1="80" y1="420" x2="960" y2="420" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
+        <text x="72" y="424" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">0%</text>
+        <text x="72" y="348.0" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">20%</text><text x="72" y="272.0" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">40%</text><text x="72" y="196.0" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">60%</text><text x="72" y="120.0" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">80%</text><text x="72" y="44.0" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">100%</text>
+
+        <polyline points="80.0,86.6 173.3,181.0 266.7,181.4 360.0,206.6 453.3,199.1 546.7,194.6 640.0,199.1 733.3,194.4 826.7,194.6 920.0,194.9" fill="none" stroke="#7c8f6f" stroke-width="1.4" stroke-linejoin="round"/>
+        <circle cx="80.0" cy="86.6" r="3" fill="#7c8f6f"/>
+      <circle cx="173.3" cy="181.0" r="3" fill="#7c8f6f"/>
+      <circle cx="266.7" cy="181.4" r="3" fill="#7c8f6f"/>
+      <circle cx="360.0" cy="206.6" r="3" fill="#7c8f6f"/>
+      <circle cx="453.3" cy="199.1" r="3" fill="#7c8f6f"/>
+      <circle cx="546.7" cy="194.6" r="3" fill="#7c8f6f"/>
+      <circle cx="640.0" cy="199.1" r="3" fill="#7c8f6f"/>
+      <circle cx="733.3" cy="194.4" r="3" fill="#7c8f6f"/>
+      <circle cx="826.7" cy="194.6" r="3" fill="#7c8f6f"/>
+      <circle cx="920.0" cy="194.9" r="3" fill="#7c8f6f"/>
+        <polygon points="80.0,40.4 173.3,56.0 266.7,40.8 360.0,90.2 453.3,57.9 546.7,58.1 640.0,59.1 733.3,40.0 826.7,71.9 920.0,40.0 920.0,420.0 80.0,420.0" fill="rgba(191,69,32,0.06)"/>
+        <polyline points="80.0,40.4 173.3,56.0 266.7,40.8 360.0,90.2 453.3,57.9 546.7,58.1 640.0,59.1 733.3,40.0 826.7,71.9 920.0,40.0" fill="none" stroke="#bf4520" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="80.0" cy="40.4" r="4" fill="#bf4520"/>
+      <circle cx="173.3" cy="56.0" r="4" fill="#bf4520"/>
+      <circle cx="266.7" cy="40.8" r="4" fill="#bf4520"/>
+      <circle cx="360.0" cy="90.2" r="4" fill="#bf4520"/>
+      <circle cx="453.3" cy="57.9" r="4" fill="#bf4520"/>
+      <circle cx="546.7" cy="58.1" r="4" fill="#bf4520"/>
+      <circle cx="640.0" cy="59.1" r="4" fill="#bf4520"/>
+      <circle cx="733.3" cy="40.0" r="4" fill="#bf4520"/>
+      <circle cx="826.7" cy="71.9" r="4" fill="#bf4520"/>
+      <circle cx="920.0" cy="40.0" r="4" fill="#bf4520"/>
+        <line x1="360.0" y1="40" x2="360.0" y2="420" stroke="rgba(191,69,32,0.35)" stroke-width="1" stroke-dasharray="4,3"/><circle cx="360.0" cy="206.6" r="5.5" fill="#f5f5f5" stroke="#bf4520" stroke-width="1.8"/><rect x="304.0" y="219.6" width="112" height="16" rx="3" fill="#f5f5f5" stroke="rgba(191,69,32,0.40)" stroke-width="0.8"/><text x="360.0" y="230.6" fill="#bf4520" font-size="8.5" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle">BEST E4 · 56.1% CER</text>
+
+        <text x="80.0" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">E1</text>
+      <text x="173.3" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">E2</text>
+      <text x="266.7" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">E3</text>
+      <text x="360.0" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">E4</text>
+      <text x="453.3" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">E5</text>
+      <text x="546.7" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">E6</text>
+      <text x="640.0" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">E7</text>
+      <text x="733.3" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">E8</text>
+      <text x="826.7" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">E9</text>
+      <text x="920.0" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">E10</text>
+
+        <line x1="40" y1="462" x2="960" y2="462" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
+        <text x="40" y="478" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+
+        <line x1="40" y1="496" x2="64" y2="496" stroke="#bf4520" stroke-width="1.8"/>
+        <circle cx="52" cy="496" r="4" fill="#bf4520"/>
+        <text x="72" y="500" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Unseen Val WER (%) · focal</text>
+
+        <line x1="260" y1="496" x2="284" y2="496" stroke="#7c8f6f" stroke-width="1.4"/>
+        <text x="292" y="500" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Unseen Val CER (%)</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

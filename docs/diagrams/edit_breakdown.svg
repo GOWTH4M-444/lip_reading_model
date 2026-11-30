@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1000 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="edit-breakdown-title edit-breakdown-desc" id="edit_breakdown-root">
+        <title id="edit-breakdown-title">Character and Word Edit Composition</title>
+        <desc id="edit-breakdown-desc">Horizontal stacked bars showing substitutions, deletions, and insertions on held-out unseen test utterances.</desc>
+  <defs>
+      <style>@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;family=Noto+Serif:ital@0;1&amp;family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@400&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@400&amp;display=swap');
+      #edit_breakdown-root { --color-paper:#f5f5f5; --color-ink:#2d3142; --color-muted:#4f5d75; --color-accent:#bf4520; --font-sans:'Geist',system-ui,sans-serif; --font-serif:'Instrument Serif',serif; --font-mono:'Geist Mono',ui-monospace,monospace; }
+      #edit_breakdown-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #edit_breakdown-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#edit_breakdown-root .diagram-container { overflow-x: visible; }
+}</style>
+  </defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+        
+        <line x1="180" y1="104" x2="180" y2="318" stroke="#2d3142" stroke-width="1" stroke-opacity="0.22"/>
+        <line x1="180" y1="318" x2="920" y2="318" stroke="#2d3142" stroke-width="1" stroke-opacity="0.22"/>
+        <text x="180" y="336" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">0%</text>
+        <text x="550" y="336" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">50%</text>
+        <text x="920" y="336" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">100%</text>
+
+        <text x="166" y="168.0" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end">Char Edits</text><rect x="180.0" y="140.0" width="520.2" height="46" fill="#f5f5f5"/><rect x="180.0" y="140.0" width="520.2" height="46" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.14"/><text x="440.1" y="167.0" fill="#bf4520" font-size="9" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle">S: 9,778 (70.3%)</text><rect x="700.2" y="140.0" width="209.9" height="46" fill="#f5f5f5"/><rect x="700.2" y="140.0" width="209.9" height="46" fill="#4f5d75" stroke="#4f5d75" stroke-width="1" fill-opacity="0.15"/><text x="805.1" y="167.0" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle">D: 3,946 (28.4%)</text><rect x="910.1" y="140.0" width="9.9" height="46" fill="#f5f5f5"/><rect x="910.1" y="140.0" width="9.9" height="46" fill="#7c8f6f" stroke="#7c8f6f" stroke-width="1" fill-opacity="0.18"/><text x="166" y="268.0" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end">Word Edits</text><rect x="180.0" y="240.0" width="740.0" height="46" fill="#f5f5f5"/><rect x="180.0" y="240.0" width="740.0" height="46" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.14"/><text x="550.0" y="267.0" fill="#bf4520" font-size="9" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle">S: 5,211 (100.0%)</text>
+
+        <line x1="40" y1="378" x2="960" y2="378" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.10"/>
+        <text x="40" y="394" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+
+        <rect x="40" y="406" width="14" height="10" rx="2" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.14"/>
+        <text x="60" y="414" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Substitutions (9,778 char / 5,211 word)</text>
+
+        <rect x="320" y="406" width="14" height="10" rx="2" fill="#4f5d75" stroke="#4f5d75" stroke-width="1" fill-opacity="0.15"/>
+        <text x="340" y="414" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Deletions (3,946 char / 0 word)</text>
+
+        <rect x="580" y="406" width="14" height="10" rx="2" fill="#7c8f6f" stroke="#7c8f6f" stroke-width="1" fill-opacity="0.18"/>
+        <text x="600" y="414" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Insertions (186 char / 0 word)</text>
+    
+      </svg>
